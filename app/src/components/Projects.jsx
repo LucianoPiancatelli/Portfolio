@@ -9,7 +9,7 @@ export default function Projects() {
       result: 'Incluye un modo demo con un clic para explorarla sin registrarse.',
       tech: ['React', 'Node.js', 'Express', 'MongoDB', 'Tailwind', 'OpenAI'],
       github: 'https://github.com/LucianoPiancatelli/Tesis-Joblu',
-      live: 'https://joblu.vercel.app/',
+      live: 'https://tesis-joblu.vercel.app/',
       image: '/projects/joblu.png',
     },
     {
