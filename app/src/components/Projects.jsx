@@ -20,7 +20,7 @@ export default function Projects() {
       tech: ['PHP', 'Laravel 11', 'MySQL', 'Tailwind', 'Vite', 'Blade'],
       github: 'https://github.com/LucianoPiancatelli/multiverse-comics',
       live: 'https://multiverse-comics-b5qp.onrender.com/',
-      image: '/projects/multiverse.webp',
+      image: '/projects/multiverse.png',
     },
   ];
 
