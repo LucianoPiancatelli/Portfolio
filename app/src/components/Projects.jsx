@@ -22,6 +22,16 @@ export default function Projects() {
       live: 'https://multiverse-comics-b5qp.onrender.com/',
       image: '/projects/multiverse.png',
     },
+    {
+      title: 'Taller Norte Motor',
+      description: 'Landing page para un taller mecánico ficticio de zona norte, pensada para que el visitante pida un turno por WhatsApp o por formulario. Muestra servicios, el proceso de trabajo, reseñas, preguntas frecuentes y mapa.',
+      role: 'Mi rol: diseño y desarrollo completo, del sistema de colores al deploy en Netlify.',
+      result: 'Lighthouse en celular: 99 en performance y 100 en accesibilidad, buenas prácticas y SEO.',
+      tech: ['HTML', 'Tailwind', 'JavaScript', 'Netlify Forms', 'SEO'],
+      github: 'https://github.com/LucianoPiancatelli/taller-norte-motor',
+      live: 'https://taller-norte-motor.netlify.app/',
+      image: '/projects/taller-norte-motor.webp',
+    },
   ];
 
   const tilts = ['tilt-l', 'tilt-r'];
